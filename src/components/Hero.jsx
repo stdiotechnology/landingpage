@@ -1,4 +1,4 @@
-import { Typography, Button, Space, Row, Col, theme } from 'antd';
+import { Typography, Button, Space, Row, Col, theme, Grid } from 'antd';
 import { RightOutlined, MailOutlined } from '@ant-design/icons';
 import mainBg from '../assets/images/main.jpg';
 import { useLanguage } from '../context/LanguageContext';
@@ -8,11 +8,12 @@ const { Title, Paragraph } = Typography;
 const Hero = ({ isDarkMode }) => {
     const { token } = theme.useToken();
     const { t } = useLanguage();
+    const screens = Grid.useBreakpoint();
     return (
         <div
             id="home"
             style={{
-                minHeight: '90vh',
+                minHeight: '105dvh',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -42,7 +43,7 @@ const Hero = ({ isDarkMode }) => {
             <div style={{ maxWidth: '1200px', width: '100%', position: 'relative', zIndex: 2 }}>
                 <Row gutter={[48, 48]} align="middle">
                     <Col xs={24} md={12}>
-                        <Title level={1} style={{ fontSize: '4rem', marginBottom: '16px', lineHeight: 1.1 }}>
+                        <Title level={1} style={{ fontSize: !screens.md ? '3.2rem' : '4rem', marginBottom: '16px', lineHeight: 1.1, marginTop: !screens.md ? '100px' : '0' }}>
                             {t('hero.title_smart')} <span style={{ color: '#30a499' }}>{t('hero.title_energy')}</span> <br /> {t('hero.title_solutions')}
                         </Title>
                         <Paragraph style={{ fontSize: '1.25rem', color: token.colorTextSecondary, marginBottom: '32px' }}>
@@ -70,7 +71,7 @@ const Hero = ({ isDarkMode }) => {
                     <Col xs={24} md={12} style={{ display: 'flex', justifyContent: 'center' }}>
                         <div style={{
                             width: '100%',
-                            height: '400px',
+                            height: '320px',
                             background: 'linear-gradient(45deg, #262626 25%, #303030 25%, #303030 50%, #262626 50%, #262626 75%, #303030 75%, #303030 100%)',
                             backgroundSize: '40px 40px',
                             borderRadius: '16px',
@@ -81,7 +82,8 @@ const Hero = ({ isDarkMode }) => {
                             justifyContent: 'center',
                             color: '#595959',
                             fontSize: '1.5rem',
-                            textAlign: 'center'
+                            textAlign: 'center',
+                            marginBottom: !screens.md ? '48px' : '0'
                         }}>
                             [Industrial SCADA Dashboard Visualization]
                         </div>
