@@ -50,7 +50,7 @@ const Contact = ({ isDarkMode }) => {
                                 <MailOutlined style={{ fontSize: '20px', color: '#30a499', marginTop: '4px' }} />
                                 <div>
                                     <Text strong style={{ display: 'block', marginBottom: '4px' }}>{t('contact.info.email')}</Text>
-                                    <Text style={{ color: token.colorTextSecondary }}>info@std.io</Text>
+                                    <Text style={{ color: token.colorTextSecondary }}>info@std55555555.io</Text>
                                 </div>
                             </div>
                         </div>
