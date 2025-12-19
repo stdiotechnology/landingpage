@@ -7,6 +7,7 @@ import Portfolio from './components/Portfolio';
 import TrustedBy from './components/TrustedBy';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import FacebookChat from './components/FacebookChat';
 
 import { LanguageProvider } from './context/LanguageContext';
 
@@ -57,6 +58,7 @@ function App() {
             <Contact isDarkMode={isDarkMode} />
           </Content>
           <Footer isDarkMode={isDarkMode} />
+          <FacebookChat />
         </Layout>
       </ConfigProvider>
     </LanguageProvider>

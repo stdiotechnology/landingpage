@@ -94,6 +94,7 @@ export const translations = {
         },
         footer: {
             copyright: '© 2023 STD.IO Energy Solutions. All rights reserved.',
+            messageUs: 'Message Us',
         },
     },
     th: {
@@ -191,6 +192,7 @@ export const translations = {
         },
         footer: {
             copyright: '© 2023 STD.IO Energy Solutions. สงวนลิขสิทธิ์',
+            messageUs: 'ส่งข้อความหาเรา',
         },
     },
 };
